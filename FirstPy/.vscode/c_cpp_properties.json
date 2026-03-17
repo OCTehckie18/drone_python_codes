@@ -1,0 +1,20 @@
+{
+  "configurations": [
+    {
+      "name": "windows-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:\\PlutoIDE\\tools\\ARM GNU ToolChain\\arm-none-eabi\\include",
+        "C:\\PlutoIDE\\tools\\ARM GNU ToolChain\\lib\\gcc\\arm-none-eabi\\14.2.1\\include"
+      ],
+      "compilerPath": "C:/PlutoIDE/tools/ARM GNU ToolChain/bin/arm-none-eabi-gcc.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-gcc-x64",
+      "compilerArgs": [
+        ""
+      ]
+    }
+  ],
+  "version": 4
+}

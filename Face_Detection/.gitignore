@@ -1,0 +1,7 @@
+drone_env/
+known_faces/
+logs/
+__pycache__/
+*.pkl
+*.pyc
+dlib-*.whl
